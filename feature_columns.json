@@ -1,0 +1,1 @@
+{"feature_names": ["Income", "Age", "Household_Size", "Recency", "Education_Code"], "education_mapping": {"2n Cycle": 0, "Basic": 1, "Graduation": 2, "Master": 3, "PhD": 4}}
